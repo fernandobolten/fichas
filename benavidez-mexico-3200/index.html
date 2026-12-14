@@ -120,9 +120,9 @@ footer{border-top:1px solid var(--line);padding-block:18px;font-size:12px;color:
 
   <div class="wrap">
     <div class="mosaic" id="mosaic">
-      <button class="big" data-i="0" aria-label="Ver fotos"><img src="fotos/01.jpg" alt="Jardín"></button>
-      <button class="side" data-i="1" aria-label="Ver fotos"><img src="fotos/02.jpg" alt="Galería"></button>
-      <button class="side" data-i="2" aria-label="Ver fotos"><img src="fotos/03.jpg" alt="Living"></button>
+      <button class="big" data-i="0" aria-label="Ver fotos"><img src="fotos/01.jpg" alt="Pileta y jardín"></button>
+      <button class="side" data-i="1" aria-label="Ver fotos"><img src="fotos/02.jpg" alt="Pileta"></button>
+      <button class="side" data-i="2" aria-label="Ver fotos"><img src="fotos/03.jpg" alt="Galería con parrilla"></button>
       <button class="all" data-i="0" type="button">Ver las 15 fotos</button>
     </div>
   </div>
@@ -136,7 +136,7 @@ footer{border-top:1px solid var(--line);padding-block:18px;font-size:12px;color:
 
       <section class="desc">
         <h2>Descripción</h2>
-        <p>Casaquinta en Benavídez, a pasos del acceso a Panamericana Ramal Escobar, rodeada de verde y con cercos naturales que dan privacidad.</p><p>Galería con parrilla, horno de barro y fogonero, jardín arbolado y piscina. Disponible enero y febrero.</p>
+        <p>Casaquinta en Benavídez, a pasos del acceso a Panamericana Ramal Escobar, rodeada de verde y con cercos naturales que dan privacidad.</p><p>Galería con parrilla, horno de barro y fogonero, jardín arbolado cerrado por cercos naturales y piscina propia. Disponible enero y febrero.</p>
       </section>
       <section><h2>Distribución</h2><ul class="levels"><li><em>Planta baja</em><span>Hall, living luminoso con ventanales al jardín, cocina comedor equipada con barra, baño completo, un dormitorio con vista a la piscina y lavadero.</span></li><li><em>Planta alta</em><span>Dos dormitorios más.</span></li></ul></section>
       <section>
@@ -185,7 +185,7 @@ footer{border-top:1px solid var(--line);padding-block:18px;font-size:12px;color:
 </div>
 
 <script>
-const caps=["Jardín", "Galería", "Living", "Jardín", "Living", "Comedor", "Cocina", "Cocina", "Dormitorio", "Dormitorio", "Baño", "Galería", "Jardín", "Ingreso", "Lavadero"];
+const caps=["Pileta y jardín", "Pileta", "Galería con parrilla", "Jardín", "Galería", "Living", "Living", "Comedor", "Cocina", "Dormitorio principal", "Dormitorio", "Jardín", "Pileta", "Horno de barro y fogonero", "Baño"];
 const fotos=caps.map((c,i)=>({src:"fotos/"+String(i+1).padStart(2,"0")+".jpg",cap:c}));
 const lb=document.getElementById("lb"),img=document.getElementById("lbimg"),cap=document.getElementById("lbcap");
 let cur=0;
